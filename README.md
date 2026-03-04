@@ -12,7 +12,7 @@ Unlike simple command-line tools, this project features a user-friendly windowed
 
 ## 🛠️ Tech Stack
 * **Language:** Python 3
-* **GUI Framework:** Tkinter (Python's standard GUI library) [or replace with PyQt if you used that]
+* **GUI Framework:** Tkinter (Python's standard GUI library)
 * **Data Storage:** `.txt` / `.csv` files (File handling for data persistence)
 * **Architecture:** Event-driven programming
 
